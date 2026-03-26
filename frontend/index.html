@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CargoAIML | Advanced Security Protocol</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-section">
+                <div class="logo-icon">C</div>
+                <h1>CargoAIML</h1>
+            </div>
+            <nav class="nav-menu">
+                <div class="nav-item active">
+                    <span class="icon">🔍</span>
+                    <span>Live Scan</span>
+                </div>
+                <div class="nav-item">
+                    <span class="icon">📊</span>
+                    <span>Analytics</span>
+                </div>
+                <div class="nav-item">
+                    <span class="icon">📁</span>
+                    <span>Archive</span>
+                </div>
+                <div class="nav-item">
+                    <span class="icon">⚙️</span>
+                    <span>Settings</span>
+                </div>
+            </nav>
+            <div class="system-status">
+                <div class="status-indicator online"></div>
+                <span>Protocol: Active</span>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="protocol-info">
+                    <span class="label">Protocol ID:</span>
+                    <span class="value">CA-2026-X8</span>
+                </div>
+                <div class="user-profile">
+                    <span>Officer Jenkins</span>
+                    <div class="avatar"></div>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <!-- Scanner View -->
+                <section class="scanner-section card">
+                    <div class="card-header">
+                        <h2>X-RAY SCANNER (TIER 1-3)</h2>
+                        <div class="badge neon-blue">LIVE_FEED</div>
+                    </div>
+                    <div class="viewport" id="viewport">
+                        <div class="scan-beam" id="scanBeam"></div>
+                        <div class="upload-placeholder" id="uploadPlaceholder">
+                            <div class="upload-icon">📤</div>
+                            <p>Drag & Drop Cargo Image</p>
+                            <button class="btn-primary" onclick="document.getElementById('fileInput').click()">Upload Scan</button>
+                            <input type="file" id="fileInput" hidden accept="image/*">
+                        </div>
+                        <canvas id="scanCanvas" class="hidden"></canvas>
+                        <div id="detectionOverlay" class="overlay"></div>
+                    </div>
+                </section>
+
+                <!-- Analysis Panel -->
+                <section class="analysis-section">
+                    <!-- Risk Score -->
+                    <div class="card risk-card">
+                        <h3>THREAT ASSESSMENT</h3>
+                        <div class="risk-ring-container">
+                            <div class="risk-ring" id="riskRing">
+                                <span id="riskValue">0%</span>
+                            </div>
+                        </div>
+                        <p id="riskStatus">System Standing By...</p>
+                    </div>
+
+                    <!-- Anomalies -->
+                    <div class="card anomaly-card">
+                        <h3>ANOMALY ENGINE</h3>
+                        <div class="anomaly-meter">
+                            <div class="meter-fill" id="anomalyMeter" style="width: 0%"></div>
+                        </div>
+                        <div class="anomaly-list" id="anomalyList">
+                            <p class="empty-msg">No anomalies found.</p>
+                        </div>
+                    </div>
+
+                    <!-- Action Center -->
+                    <div class="card action-card">
+                        <h3>SECURITY ACTIONS</h3>
+                        <div class="action-buttons">
+                            <button class="btn-action success">CLEAR CARGO</button>
+                            <button class="btn-action danger">FLAG FOR REVIEW</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
